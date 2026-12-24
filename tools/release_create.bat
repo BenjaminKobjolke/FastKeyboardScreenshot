@@ -19,7 +19,7 @@ if not exist "%RELEASE_TOOL_DIR%\ftp_profiles.ini" (
   exit /b 1
 )
 cd /d "%RELEASE_TOOL_DIR%"
-call uv run python -m release_tool create "%~dp0release_create.ini" --project-root "%~dp0.." %*
+call uv run python -m release_tool create "%~dp0release_create.ini" --project-root "%~dp0.." --yes %*
 set "RELEASE_EXIT_CODE=%ERRORLEVEL%"
 cd /d "%~dp0"
 endlocal & exit /b %RELEASE_EXIT_CODE%
