@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Nahrávání videa a další nástroje pro anotace",
+  "notes": [
+    "Nově: Nahrávejte oblast obrazovky jako video MP4 (vyžaduje ffmpeg).",
+    "Nově: V okně náhledu kreslete rovné čáry, včetně propojených čar složených z více úseků.",
+    "Nově: Používejte myš ve všech režimech anotací v okně náhledu.",
+    "Nově: Kliknutím umístíte čísla, která se automaticky zvyšují.",
+    "Nově: Otevřete obrázek v okně náhledu zadáním jeho cesty na příkazovém řádku.",
+    "Nově: Používejte samostatný soubor nastavení pro každý počítač.",
+    "Vylepšeno: Opětovné spuštění aplikace zavře předchozí instanci, i když zamrzla.",
+    "Opraveno: Aplikace se po změně rozlišení nebo měřítka správně restartuje."
+  ]
+}

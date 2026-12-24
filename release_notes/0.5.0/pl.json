@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Nagrywanie wideo i więcej narzędzi do adnotacji",
+  "notes": [
+    "Nowość: Nagrywaj wybrany obszar ekranu jako wideo MP4 (wymaga ffmpeg).",
+    "Nowość: Rysuj proste linie w oknie podglądu, także połączone linie składające się z wielu segmentów.",
+    "Nowość: Korzystaj z myszy we wszystkich trybach adnotacji w oknie podglądu.",
+    "Nowość: Kliknij, aby wstawić liczby, które będą automatycznie zwiększane.",
+    "Nowość: Otwieraj pliki graficzne w oknie podglądu, podając ich ścieżkę w wierszu poleceń.",
+    "Nowość: Korzystaj z osobnego pliku ustawień na każdym komputerze.",
+    "Ulepszenie: Ponowne uruchomienie aplikacji zamyka jej poprzednią instancję, nawet jeśli przestała odpowiadać.",
+    "Naprawiono: Aplikacja uruchamia się ponownie prawidłowo po zmianie rozdzielczości lub skalowania."
+  ]
+}

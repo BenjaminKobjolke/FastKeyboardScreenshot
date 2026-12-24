@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Videoaufzeichnung und weitere Markierungswerkzeuge",
+  "notes": [
+    "Neu: Einen Bildschirmbereich als MP4-Video aufzeichnen (erfordert ffmpeg).",
+    "Neu: Im Vorschaufenster gerade Linien zeichnen, auch zusammenhängende Linien aus mehreren Segmenten.",
+    "Neu: Die Maus in allen Markierungsmodi des Vorschaufensters verwenden.",
+    "Neu: Klicken, um Zahlen zu platzieren, die automatisch hochzählen.",
+    "Neu: Eine Bilddatei im Vorschaufenster öffnen, indem ihr Pfad über die Befehlszeile übergeben wird.",
+    "Neu: Für jeden PC eine separate Einstellungsdatei verwenden.",
+    "Verbessert: Ein erneuter Start der App schließt die vorherige Instanz, selbst wenn sie hängt.",
+    "Behoben: Die App startet nach einer Änderung der Auflösung oder Skalierung wieder korrekt."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Video ierakstīšana un citi anotēšanas rīki",
+  "notes": [
+    "Jauns: ierakstiet ekrāna apgabalu MP4 video formātā (nepieciešams ffmpeg).",
+    "Jauns: zīmējiet taisnas līnijas priekšskatījuma logā, tostarp savienotas līnijas no vairākiem segmentiem.",
+    "Jauns: izmantojiet peli visos priekšskatījuma loga anotēšanas režīmos.",
+    "Jauns: noklikšķiniet, lai ievietotu numurus, kas automātiski palielinās.",
+    "Jauns: atveriet attēla failu priekšskatījuma logā, norādot tā ceļu komandrindā.",
+    "Jauns: izmantojiet atsevišķu iestatījumu failu katram datoram.",
+    "Uzlabots: atkārtoti palaižot lietotni, vecā instance tiek aizvērta pat tad, ja tā nereaģē.",
+    "Novērsta kļūda: pēc izšķirtspējas vai mērogošanas izmaiņām lietotne tiek pareizi restartēta."
+  ]
+}

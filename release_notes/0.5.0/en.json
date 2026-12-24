@@ -1,0 +1,15 @@
+{
+    "version": "0.5.0",
+    "date": "2026-12-24",
+    "title": "Video recording and more annotation tools",
+    "notes": [
+        "New: Record a screen region as an MP4 video (requires ffmpeg).",
+        "New: Draw straight lines in the preview window, including connected multi-segment lines.",
+        "New: Use the mouse in all annotation modes of the preview window.",
+        "New: Click to place numbers that count up automatically.",
+        "New: Open an image file in the preview window by passing its path on the command line.",
+        "New: Use a separate settings file for each PC.",
+        "Improved: Starting the app again closes the old instance, even if it is hung.",
+        "Fixed: The app restarts correctly after a resolution or scaling change."
+    ]
+}

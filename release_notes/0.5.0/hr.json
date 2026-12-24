@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Snimanje videozapisa i dodatni alati za označavanje",
+  "notes": [
+    "Novo: Snimite područje zaslona kao MP4 videozapis (potreban je ffmpeg).",
+    "Novo: Crtajte ravne linije u prozoru za pregled, uključujući povezane višedijelne linije.",
+    "Novo: Upotrebljavajte miš u svim načinima označavanja u prozoru za pregled.",
+    "Novo: Kliknite za postavljanje brojeva koji se automatski povećavaju.",
+    "Novo: Otvorite slikovnu datoteku u prozoru za pregled tako da njezinu putanju navedete u naredbenom retku.",
+    "Novo: Upotrebljavajte zasebnu datoteku s postavkama za svako računalo.",
+    "Poboljšano: Ponovno pokretanje aplikacije zatvara staru instancu, čak i ako se zamrznula.",
+    "Ispravljeno: Aplikacija se ispravno ponovno pokreće nakon promjene razlučivosti ili skaliranja."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Video salvestamine ja rohkem annotatsioonitööriistu",
+  "notes": [
+    "Uus: Salvesta ekraanipiirkond MP4-videona (vajab ffmpeg-i).",
+    "Uus: Joonista eelvaateaknas sirgjooni, sealhulgas ühendatud mitmest lõigust koosnevaid jooni.",
+    "Uus: Kasuta hiirt eelvaateakna kõigis annotatsioonirežiimides.",
+    "Uus: Klõpsa, et paigutada automaatselt kasvava numbriga numbreid.",
+    "Uus: Ava pildifail eelvaateaknas, edastades selle asukoha käsureal.",
+    "Uus: Kasuta iga arvuti jaoks eraldi seadete faili.",
+    "Täiustatud: Rakenduse uuesti käivitamisel suletakse vana eksemplar, isegi kui see on hangunud.",
+    "Parandatud: Rakendus käivitub pärast eraldusvõime või skaleerimise muutmist õigesti uuesti."
+  ]
+}

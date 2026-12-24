@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Registrazione video e altri strumenti di annotazione",
+  "notes": [
+    "Novità: registra un'area dello schermo come video MP4 (richiede ffmpeg).",
+    "Novità: traccia linee rette nella finestra di anteprima, incluse linee connesse composte da più segmenti.",
+    "Novità: usa il mouse in tutte le modalità di annotazione della finestra di anteprima.",
+    "Novità: fai clic per inserire numeri che aumentano automaticamente.",
+    "Novità: apri un file immagine nella finestra di anteprima specificandone il percorso dalla riga di comando.",
+    "Novità: usa un file di impostazioni separato per ogni PC.",
+    "Miglioramento: se avvii di nuovo l'app, la vecchia istanza viene chiusa, anche se è bloccata.",
+    "Correzione: l'app si riavvia correttamente dopo una modifica della risoluzione o del ridimensionamento."
+  ]
+}

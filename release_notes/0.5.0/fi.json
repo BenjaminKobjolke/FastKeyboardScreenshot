@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Videotallennus ja lisää merkintätyökaluja",
+  "notes": [
+    "Uutta: Tallenna näytön alue MP4-videoksi (vaatii ffmpeg-ohjelman).",
+    "Uutta: Piirrä suoria viivoja esikatseluikkunassa, myös toisiinsa yhdistettyjä moniosaisia viivoja.",
+    "Uutta: Käytä hiirtä esikatseluikkunan kaikissa merkintätiloissa.",
+    "Uutta: Lisää numeroita napsauttamalla; numerot kasvavat automaattisesti.",
+    "Uutta: Avaa kuvatiedosto esikatseluikkunassa antamalla sen polku komentorivillä.",
+    "Uutta: Käytä jokaiselle tietokoneelle erillistä asetustiedostoa.",
+    "Parannettu: Sovelluksen käynnistäminen uudelleen sulkee vanhan esiintymän, vaikka se olisi jumissa.",
+    "Korjattu: Sovellus käynnistyy oikein uudelleen tarkkuuden tai skaalauksen muuttamisen jälkeen."
+  ]
+}

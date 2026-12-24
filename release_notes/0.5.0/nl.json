@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Video-opnamen en meer annotatietools",
+  "notes": [
+    "Nieuw: Neem een schermgebied op als MP4-video (vereist ffmpeg).",
+    "Nieuw: Teken rechte lijnen in het voorbeeldvenster, ook verbonden lijnen met meerdere segmenten.",
+    "Nieuw: Gebruik de muis in alle annotatiemodi van het voorbeeldvenster.",
+    "Nieuw: Klik om automatisch oplopende nummers te plaatsen.",
+    "Nieuw: Open een afbeeldingsbestand in het voorbeeldvenster door het pad ervan op de opdrachtregel op te geven.",
+    "Nieuw: Gebruik voor elke pc een afzonderlijk instellingenbestand.",
+    "Verbeterd: Als je de app opnieuw start, wordt de oude instantie gesloten, zelfs als deze is vastgelopen.",
+    "Opgelost: De app start correct opnieuw op na een wijziging van de resolutie of schaal."
+  ]
+}

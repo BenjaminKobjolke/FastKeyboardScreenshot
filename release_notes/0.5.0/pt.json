@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Gravação de vídeo e mais ferramentas de anotação",
+  "notes": [
+    "Novo: Grave uma região do ecrã como vídeo MP4 (requer ffmpeg).",
+    "Novo: Desenhe linhas retas na janela de pré-visualização, incluindo linhas ligadas com vários segmentos.",
+    "Novo: Utilize o rato em todos os modos de anotação da janela de pré-visualização.",
+    "Novo: Clique para colocar números que aumentam automaticamente.",
+    "Novo: Abra um ficheiro de imagem na janela de pré-visualização indicando o respetivo caminho na linha de comandos.",
+    "Novo: Utilize um ficheiro de definições separado para cada PC.",
+    "Melhorado: Iniciar novamente a aplicação fecha a instância anterior, mesmo que esta esteja bloqueada.",
+    "Corrigido: A aplicação reinicia corretamente após uma alteração da resolução ou da escala."
+  ]
+}

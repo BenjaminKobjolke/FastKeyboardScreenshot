@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Vaizdo įrašymas ir daugiau anotavimo įrankių",
+  "notes": [
+    "Nauja: įrašykite ekrano sritį į MP4 vaizdo įrašą (reikalinga „ffmpeg“).",
+    "Nauja: peržiūros lange brėžkite tiesias linijas, įskaitant sujungtas kelių segmentų linijas.",
+    "Nauja: naudokite pelę visuose peržiūros lango anotavimo režimuose.",
+    "Nauja: spustelėkite, kad įterptumėte automatiškai didėjančius numerius.",
+    "Nauja: atverkite vaizdo failą peržiūros lange, komandinėje eilutėje nurodę jo kelią.",
+    "Nauja: naudokite atskirą nustatymų failą kiekvienam kompiuteriui.",
+    "Patobulinta: vėl paleidus programą, ankstesnis jos egzempliorius uždaromas, net jei jis nebeatsako.",
+    "Ištaisyta: pakeitus raišką arba mastelį, programa tinkamai paleidžiama iš naujo."
+  ]
+}

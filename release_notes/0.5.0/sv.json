@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Videoinspelning och fler annoteringsverktyg",
+  "notes": [
+    "Nytt: Spela in ett område av skärmen som en MP4-video (kräver ffmpeg).",
+    "Nytt: Rita raka linjer i förhandsgranskningsfönstret, även sammanhängande linjer med flera segment.",
+    "Nytt: Använd musen i alla annoteringslägen i förhandsgranskningsfönstret.",
+    "Nytt: Klicka för att placera nummer som räknas upp automatiskt.",
+    "Nytt: Öppna en bildfil i förhandsgranskningsfönstret genom att ange dess sökväg på kommandoraden.",
+    "Nytt: Använd en separat inställningsfil för varje dator.",
+    "Förbättrat: Om du startar appen igen stängs den tidigare instansen, även om den har hängt sig.",
+    "Åtgärdat: Appen startar om korrekt efter en ändring av upplösning eller skalning."
+  ]
+}

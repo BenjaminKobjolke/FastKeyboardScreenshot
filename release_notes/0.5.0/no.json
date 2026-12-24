@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Videoopptak og flere annoteringsverktøy",
+  "notes": [
+    "Nytt: Ta opp et skjermområde som en MP4-video (krever ffmpeg).",
+    "Nytt: Tegn rette linjer i forhåndsvisningsvinduet, inkludert sammenhengende linjer med flere segmenter.",
+    "Nytt: Bruk musen i alle annoteringsmodusene i forhåndsvisningsvinduet.",
+    "Nytt: Klikk for å plassere tall som øker automatisk.",
+    "Nytt: Åpne en bildefil i forhåndsvisningsvinduet ved å angi filbanen på kommandolinjen.",
+    "Nytt: Bruk en egen innstillingsfil for hver PC.",
+    "Forbedret: Hvis du starter appen på nytt, lukkes den gamle instansen, selv om den har låst seg.",
+    "Rettet: Appen starter på nytt på riktig måte etter at oppløsningen eller skaleringen er endret."
+  ]
+}

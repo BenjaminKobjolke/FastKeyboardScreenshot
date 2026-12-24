@@ -13,3 +13,9 @@ HANDOFF.md
 
 # External ticket tool working files
 /tickets/
+
+# Local release settings and state
+/tools/config.bat
+/tools/publish_settings.ini
+/tools/previous_version.txt
+/tools/CREATE_RELEASE_NOTES.md

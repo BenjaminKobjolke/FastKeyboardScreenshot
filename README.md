@@ -223,6 +223,10 @@ The text will be copied to the clipboard (not the image).
 FontSize=14
 ```
 
+## Development
+
+See [docs/CREATE_NEW_RELEASE.md](docs/CREATE_NEW_RELEASE.md) for how to build and publish a release.
+
 ## Licence
 
 GPL 2.0

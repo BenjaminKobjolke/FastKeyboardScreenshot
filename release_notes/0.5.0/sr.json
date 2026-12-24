@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Snimanje video-zapisa i još alatki za anotiranje",
+  "notes": [
+    "Novo: Snimajte oblast ekrana kao MP4 video-zapis (zahteva ffmpeg).",
+    "Novo: Crtajte prave linije u prozoru za pregled, uključujući povezane linije iz više segmenata.",
+    "Novo: Koristite miš u svim režimima anotiranja u prozoru za pregled.",
+    "Novo: Kliknite da biste postavili brojeve koji se automatski povećavaju.",
+    "Novo: Otvorite datoteku slike u prozoru za pregled tako što ćete proslediti njenu putanju u komandnoj liniji.",
+    "Novo: Koristite zasebnu datoteku podešavanja za svaki računar.",
+    "Poboljšano: Ponovno pokretanje aplikacije zatvara prethodnu instancu, čak i ako je prestala da reaguje.",
+    "Ispravljeno: Aplikacija se pravilno ponovo pokreće nakon promene rezolucije ili skaliranja."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Snemanje videa in dodatna orodja za označevanje",
+  "notes": [
+    "Novo: Posnemite območje zaslona kot videoposnetek MP4 (zahteva ffmpeg).",
+    "Novo: V oknu za predogled rišite ravne črte, tudi povezane večdelne črte.",
+    "Novo: V vseh načinih označevanja v oknu za predogled uporabljajte miško.",
+    "Novo: Kliknite, da postavite številke, ki se samodejno povečujejo.",
+    "Novo: Odprite slikovno datoteko v oknu za predogled tako, da v ukazni vrstici podate njeno pot.",
+    "Novo: Za vsak računalnik uporabite ločeno datoteko z nastavitvami.",
+    "Izboljšano: Če aplikacijo znova zaženete, se stari primerek zapre, tudi če se ne odziva.",
+    "Popravljeno: Aplikacija se po spremembi ločljivosti ali skaliranja pravilno znova zažene."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Videofelvétel és további annotációs eszközök",
+  "notes": [
+    "Új: Képernyőterület rögzítése MP4-videóként (ffmpeg szükséges hozzá).",
+    "Új: Egyenes vonalak rajzolása az előnézeti ablakban, akár összekapcsolt, több szakaszból álló vonalakként is.",
+    "Új: Az egér használata az előnézeti ablak összes annotálási módjában.",
+    "Új: Kattintással elhelyezhető, automatikusan növekvő sorszámok.",
+    "Új: Képfájl megnyitása az előnézeti ablakban az elérési út parancssori megadásával.",
+    "Új: Külön beállításfájl használata minden számítógéphez.",
+    "Továbbfejlesztés: Az alkalmazás újbóli indítása bezárja a korábbi példányt, még akkor is, ha az lefagyott.",
+    "Javítva: Az alkalmazás megfelelően újraindul a felbontás vagy a méretezés módosítása után."
+  ]
+}

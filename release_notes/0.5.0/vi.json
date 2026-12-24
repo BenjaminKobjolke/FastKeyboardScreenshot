@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Quay video và thêm công cụ chú thích",
+  "notes": [
+    "Mới: Ghi lại một vùng màn hình dưới dạng video MP4 (cần có ffmpeg).",
+    "Mới: Vẽ các đường thẳng trong cửa sổ xem trước, bao gồm cả các đường gồm nhiều đoạn nối tiếp nhau.",
+    "Mới: Sử dụng chuột trong tất cả các chế độ chú thích của cửa sổ xem trước.",
+    "Mới: Nhấp để đặt các số tự động tăng dần.",
+    "Mới: Mở tệp hình ảnh trong cửa sổ xem trước bằng cách truyền đường dẫn của tệp qua dòng lệnh.",
+    "Mới: Sử dụng tệp cài đặt riêng cho từng máy tính.",
+    "Cải thiện: Khởi chạy ứng dụng lần nữa sẽ đóng phiên bản cũ, ngay cả khi phiên bản đó bị treo.",
+    "Đã sửa: Ứng dụng khởi động lại chính xác sau khi thay đổi độ phân giải hoặc tỷ lệ hiển thị."
+  ]
+}

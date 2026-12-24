@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Înregistrarea video și mai multe instrumente de adnotare",
+  "notes": [
+    "Nou: Înregistrați o regiune a ecranului ca videoclip MP4 (necesită ffmpeg).",
+    "Nou: Desenați linii drepte în fereastra de previzualizare, inclusiv linii continue formate din mai multe segmente.",
+    "Nou: Folosiți mouse-ul în toate modurile de adnotare din fereastra de previzualizare.",
+    "Nou: Faceți clic pentru a plasa numere care cresc automat.",
+    "Nou: Deschideți un fișier imagine în fereastra de previzualizare furnizând calea acestuia în linia de comandă.",
+    "Nou: Folosiți un fișier separat de setări pentru fiecare PC.",
+    "Îmbunătățit: Repornirea aplicației închide instanța veche, chiar dacă aceasta nu mai răspunde.",
+    "Remediat: Aplicația repornește corect după schimbarea rezoluției sau a scalării."
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "version": "0.5.0",
+  "date": "2026-12-24",
+  "title": "Video kaydı ve daha fazla işaretleme aracı",
+  "notes": [
+    "Yeni: Ekranın bir bölümünü MP4 video olarak kaydedin (ffmpeg gerektirir).",
+    "Yeni: Önizleme penceresinde, birbirine bağlı çok parçalı çizgiler de dahil olmak üzere düz çizgiler çizin.",
+    "Yeni: Önizleme penceresindeki tüm işaretleme modlarında fareyi kullanın.",
+    "Yeni: Otomatik olarak artan sayılar yerleştirmek için tıklayın.",
+    "Yeni: Komut satırında dosya yolunu belirterek önizleme penceresinde bir görüntü dosyası açın.",
+    "Yeni: Her bilgisayar için ayrı bir ayar dosyası kullanın.",
+    "İyileştirildi: Uygulamayı yeniden başlatmak, önceki örneği yanıt vermese bile kapatır.",
+    "Düzeltildi: Çözünürlük veya ölçeklendirme değişikliğinden sonra uygulama düzgün şekilde yeniden başlar."
+  ]
+}
