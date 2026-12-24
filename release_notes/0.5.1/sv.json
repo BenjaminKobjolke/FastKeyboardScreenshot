@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Installationsprogram för Windows",
+  "notes": [
+    "Nytt: Installationsprogram för Windows med genväg i Start-menyn och avinstallationsprogram. Inga administratörsrättigheter krävs.",
+    "Förbättrat: Uppdateringar och avinstallationer behåller dina inställningar och skärmbilder. Om du vill behålla inställningarna för en uppackad kopia kopierar du dess settings.ini till %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

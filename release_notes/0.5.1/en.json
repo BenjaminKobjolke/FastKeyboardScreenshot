@@ -1,0 +1,9 @@
+{
+    "version": "0.5.1",
+    "date": "2026-12-24",
+    "title": "Windows installer",
+    "notes": [
+        "New: Windows installer with Start Menu shortcut and uninstaller. No admin rights needed.",
+        "Improved: Updates and uninstalling keep your settings and screenshots. To keep the settings of an unzipped copy, copy its settings.ini to %LOCALAPPDATA%\\FastKeyboardScreenshot."
+    ]
+}

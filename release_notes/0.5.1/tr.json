@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Windows yükleyicisi",
+  "notes": [
+    "Yeni: Başlat Menüsü kısayolu ve kaldırma programı içeren Windows yükleyicisi. Yönetici hakları gerekmez.",
+    "İyileştirildi: Güncellemeler ve kaldırma işlemi ayarlarınızı ve ekran görüntülerinizi korur. Sıkıştırılmış dosyadan çıkarılmış bir kopyanın ayarlarını korumak için settings.ini dosyasını %LOCALAPPDATA%\\FastKeyboardScreenshot konumuna kopyalayın."
+  ]
+}

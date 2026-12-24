@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Instalacioni program za Windows",
+  "notes": [
+    "Novo: Instalacioni program za Windows sa prečicom u Start meniju i programom za deinstalaciju. Nisu potrebna administratorska prava.",
+    "Poboljšano: Ažuriranja i deinstalacija čuvaju vaša podešavanja i snimke ekrana. Da biste sačuvali podešavanja raspakovane kopije, kopirajte njen settings.ini u %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

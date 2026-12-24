@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Windows-Installer",
+  "notes": [
+    "Neu: Windows-Installer mit Verknüpfung im Startmenü und Deinstallationsprogramm. Keine Administratorrechte erforderlich.",
+    "Verbessert: Bei Updates und der Deinstallation bleiben deine Einstellungen und Screenshots erhalten. Um die Einstellungen einer entpackten Version beizubehalten, kopiere deren settings.ini nach %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

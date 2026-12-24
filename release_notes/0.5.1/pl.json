@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Instalator systemu Windows",
+  "notes": [
+    "Nowość: instalator systemu Windows z pr skrótem w menu Start i deinstalatorem. Nie są wymagane uprawnienia administratora.",
+    "Ulepszenie: aktualizacje i odinstalowywanie zachowują ustawienia oraz zrzuty ekranu. Aby zachować ustawienia rozpakowanej kopii, skopiuj jej plik settings.ini do folderu %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

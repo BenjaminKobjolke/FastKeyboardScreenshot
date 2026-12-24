@@ -19,8 +19,8 @@ Hold down shift while moving the cursor to decrease the speed.
 ## Requirements & Install
 
 - You have AHK/AHK_L --> use KeyboardScreenshot.ahk
-- You don't have AHK/AHK_L --> use KeyboardScreenshot.exe from Releases
-- run install.bat
+- You don't have AHK/AHK_L --> install FastKeyboardScreenshotSetup.exe from Releases (no admin rights needed)
+- Running from source: run install.bat
 
 ## Updates
 
@@ -229,7 +229,7 @@ See [docs/CREATE_NEW_RELEASE.md](docs/CREATE_NEW_RELEASE.md) for how to build an
 
 ## Licence
 
-GPL 2.0
+MIT, see [LICENSE](LICENSE)
 
 ## Original code
 

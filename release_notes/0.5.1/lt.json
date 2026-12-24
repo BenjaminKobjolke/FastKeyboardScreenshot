@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Windows diegimo programa",
+  "notes": [
+    "Nauja: „Windows“ diegimo programa su nuoroda meniu Pradėti ir šalinimo programa. Administratoriaus teisių nereikia.",
+    "Patobulinta: Atnaujinant ir šalinant programą išsaugomi nustatymai ir ekrano kopijos. Jei norite išsaugoti išpakuotos kopijos nustatymus, nukopijuokite jos settings.ini į %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

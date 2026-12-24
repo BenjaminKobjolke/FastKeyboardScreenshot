@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Namestitveni program za Windows",
+  "notes": [
+    "Novo: Namestitveni program za Windows z bližnjico v meniju »Start« in programom za odstranitev. Skrbniške pravice niso potrebne.",
+    "Izboljšano: Posodobitve in odstranitev ohranijo vaše nastavitve in posnetke zaslona. Če želite ohraniti nastavitve razširjene kopije, kopirajte njeno datoteko settings.ini v %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

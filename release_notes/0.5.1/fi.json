@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Windows-asennusohjelma",
+  "notes": [
+    "Uutta: Windows-asennusohjelma, jossa on Käynnistä-valikon pikakuvake ja asennuksen poistaja. Järjestelmänvalvojan oikeuksia ei tarvita.",
+    "Parannettu: Päivitykset ja asennuksen poistaminen säilyttävät asetukset ja kuvakaappaukset. Jos haluat säilyttää puretun kopion asetukset, kopioi sen settings.ini tiedostoon %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

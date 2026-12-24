@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Windows instalētājs",
+  "notes": [
+    "Jauns: Windows instalētājs ar saīsni izvēlnē Sākt un atinstalētāju. Administratora tiesības nav nepieciešamas.",
+    "Uzlabots: atjaunināšanas un atinstalēšanas laikā tiek saglabāti iestatījumi un ekrānuzņēmumi. Lai saglabātu atzipotas kopijas iestatījumus, nokopējiet tās failu settings.ini uz %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

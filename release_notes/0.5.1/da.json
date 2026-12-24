@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Windows-installationsprogram",
+  "notes": [
+    "Nyt: Windows-installationsprogram med genvej i Start-menuen og afinstallationsprogram. Administratorrettigheder er ikke nødvendige.",
+    "Forbedret: Opdateringer og afinstallation bevarer dine indstillinger og skærmbilleder. Hvis du vil bevare indstillingerne fra en udpakket kopi, skal du kopiere dens settings.ini til %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

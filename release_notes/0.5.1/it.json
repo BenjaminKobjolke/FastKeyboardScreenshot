@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Programma di installazione per Windows",
+  "notes": [
+    "Novità: programma di installazione per Windows con collegamento nel menu Start e programma di disinstallazione. Non sono necessari i diritti di amministratore.",
+    "Miglioramento: gli aggiornamenti e la disinstallazione mantengono le impostazioni e gli screenshot. Per conservare le impostazioni di una copia estratta da un archivio ZIP, copia il relativo file settings.ini in %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

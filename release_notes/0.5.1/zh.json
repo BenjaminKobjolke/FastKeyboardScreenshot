@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Windows 安装程序",
+  "notes": [
+    "新增：Windows 安装程序，包含开始菜单快捷方式和卸载程序。无需管理员权限。",
+    "改进：更新和卸载时会保留您的设置和截图。若要保留解压版的设置，请将其 settings.ini 复制到 %LOCALAPPDATA%\\FastKeyboardScreenshot。"
+  ]
+}

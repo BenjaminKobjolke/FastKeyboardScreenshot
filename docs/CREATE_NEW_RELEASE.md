@@ -12,9 +12,9 @@ Configured by `tools/release_create.ini` and run by `release-tool create`. It:
 2. bumps the version (`tools\version_increment.bat`),
 3. translates the notes (`tools\translator_release_notes.bat`),
 4. builds (`build_release.bat`); a failed build rolls the version back,
-5. asks **Publish to Website?** and uploads the zip and the notes by FTP,
+5. asks **Publish to Website?** and uploads the installer and the notes by FTP,
 6. asks **Commit, tag and push?** The tag is the plain version, e.g. `0.5.0`,
-7. asks **Create GitHub Release?** and attaches the zip.
+7. asks **Create GitHub Release?** and attaches the installer.
 
 The commit uses `git add -A`: commit or stash unrelated changes first.
 
@@ -50,8 +50,13 @@ Write only `release_notes/<version>/en.json`. The other languages are generated.
 
 ## Build
 
-`build_release.bat` compiles the script, signs `KeyboardScreenshot.exe` and packs it with
-RapidOCR into `release\FastKeyboardScreenshot.zip`. The zip only exists after a complete build.
+`build_release.bat` compiles the script, signs `KeyboardScreenshot.exe`, packs it with RapidOCR
+into `release\FastKeyboardScreenshotSetup.exe` (`installer/setup.nsi`) and signs the installer.
+The installer only exists after a complete build. Needs [NSIS](https://nsis.sourceforge.io/).
+
+The installer needs no admin rights and installs to `%LOCALAPPDATA%\FastKeyboardScreenshot`.
+The app writes `settings.ini` and `screenshots\` there; updates and uninstall keep both.
+A new file in `bin\` must also be added to the uninstall section of `installer/setup.nsi`.
 
 ## Retry an upload without rebuilding
 

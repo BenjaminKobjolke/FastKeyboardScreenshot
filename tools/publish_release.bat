@@ -16,7 +16,7 @@ call "%~dp0config.bat"
 set "PREV=%~1"
 if not defined PREV if exist "%~dp0previous_version.txt" set /p "PREV="<"%~dp0previous_version.txt"
 
-for %%I in ("%~dp0..\release\FastKeyboardScreenshot.zip") do set "ARTIFACT=%%~fI"
+for %%I in ("%~dp0..\release\FastKeyboardScreenshotSetup.exe") do set "ARTIFACT=%%~fI"
 if not exist "%ARTIFACT%" (
     echo ERROR: %ARTIFACT% not found. Run build_release.bat first.
     exit /b 1

@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Instalátor pro Windows",
+  "notes": [
+    "Novinka: Instalátor pro Windows se zástupcem v nabídce Start a odinstalačním programem. Nejsou potřeba práva správce.",
+    "Vylepšení: Při aktualizaci i odinstalaci se zachovají vaše nastavení a snímky obrazovky. Chcete-li zachovat nastavení rozbalené kopie, zkopírujte soubor settings.ini do složky %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

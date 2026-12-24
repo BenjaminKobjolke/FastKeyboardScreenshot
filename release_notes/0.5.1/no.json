@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Windows-installasjonsprogram",
+  "notes": [
+    "Nytt: Windows-installasjonsprogram med snarvei på Start-menyen og avinstalleringsprogram. Administratorrettigheter er ikke nødvendig.",
+    "Forbedret: Oppdateringer og avinstallering bevarer innstillingene og skjermbildene dine. Hvis du vil beholde innstillingene for en utpakket kopi, kopierer du settings.ini-filen til %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

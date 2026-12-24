@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Windows-telepítő",
+  "notes": [
+    "Újdonság: Windows-telepítő Start menü-parancsikonnal és eltávolítóval. Nincs szükség rendszergazdai jogosultságra.",
+    "Fejlesztés: A frissítések és az eltávolítás során megmaradnak a beállításai és a képernyőképei. Egy kicsomagolt példány beállításainak megőrzéséhez másolja annak settings.ini fájlját ide: %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Program de instalare Windows",
+  "notes": [
+    "Nou: Program de instalare pentru Windows, cu o comandă rapidă în meniul Start și un program de dezinstalare. Nu sunt necesare drepturi de administrator.",
+    "Îmbunătățit: Actualizările și dezinstalarea păstrează setările și capturile de ecran. Pentru a păstra setările unei copii dezarhivate, copiați fișierul settings.ini în %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

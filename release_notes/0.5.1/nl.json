@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Windows-installatieprogramma",
+  "notes": [
+    "Nieuw: Windows-installatieprogramma met een snelkoppeling in het Startmenu en een verwijderprogramma. Geen beheerdersrechten nodig.",
+    "Verbeterd: bij updates en het verwijderen blijven je instellingen en schermafbeeldingen behouden. Als je de instellingen van een uitgepakte versie wilt behouden, kopieer je het bestand settings.ini naar %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

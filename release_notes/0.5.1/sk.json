@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Inštalátor pre Windows",
+  "notes": [
+    "Novinka: Inštalátor pre Windows s odkazom v ponuke Štart a odinštalátorom. Nie sú potrebné práva správcu.",
+    "Vylepšenie: Aktualizácie a odinštalovanie zachovajú vaše nastavenia a snímky obrazovky. Ak chcete zachovať nastavenia rozbalenej kópie, skopírujte jej súbor settings.ini do priečinka %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Instalador do Windows",
+  "notes": [
+    "Novo: instalador do Windows com atalho no menu Iniciar e desinstalador. Não são necessários direitos de administrador.",
+    "Melhorado: as atualizações e a desinstalação mantêm as suas definições e capturas de ecrã. Para manter as definições de uma cópia descompactada, copie o respetivo settings.ini para %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

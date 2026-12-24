@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Windows 설치 프로그램",
+  "notes": [
+    "새 기능: 시작 메뉴 바로 가기와 제거 프로그램이 포함된 Windows 설치 프로그램입니다. 관리자 권한이 필요하지 않습니다.",
+    "개선 사항: 업데이트하거나 제거해도 설정과 스크린샷이 유지됩니다. 압축을 푼 복사본의 설정을 유지하려면 settings.ini를 %LOCALAPPDATA%\\FastKeyboardScreenshot에 복사하세요."
+  ]
+}

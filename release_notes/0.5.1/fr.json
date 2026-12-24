@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Installateur Windows",
+  "notes": [
+    "Nouveau : installateur Windows avec raccourci dans le menu Démarrer et programme de désinstallation. Aucun droit d’administrateur requis.",
+    "Amélioration : les mises à jour et la désinstallation conservent vos paramètres et vos captures d’écran. Pour conserver les paramètres d’une copie décompressée, copiez son fichier settings.ini dans %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

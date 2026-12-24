@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Windowsi installer",
+  "notes": [
+    "Uus: Windowsi installer koos Start-menüü otsetee ja desinstallijaga. Administraatoriõigusi pole vaja.",
+    "Täiustatud: värskendamisel ja desinstallimisel säilivad seaded ja ekraanipildid. Lahtipakitud koopia seadete säilitamiseks kopeeri selle settings.ini faili asukohta %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

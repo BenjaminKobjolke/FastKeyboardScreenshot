@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Instalador de Windows",
+  "notes": [
+    "Nuevo: instalador para Windows con acceso directo en el menú Inicio y desinstalador. No se necesitan permisos de administrador.",
+    "Mejorado: las actualizaciones y la desinstalación conservan la configuración y las capturas de pantalla. Para conservar la configuración de una copia descomprimida, copia su archivo settings.ini en %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}

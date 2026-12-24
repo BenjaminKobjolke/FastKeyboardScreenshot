@@ -1,0 +1,9 @@
+{
+  "version": "0.5.1",
+  "date": "2026-12-24",
+  "title": "Trình cài đặt Windows",
+  "notes": [
+    "Mới: Trình cài đặt Windows có lối tắt trong menu Start và trình gỡ cài đặt. Không cần quyền quản trị.",
+    "Cải tiến: Khi cập nhật hoặc gỡ cài đặt, các tùy chọn cài đặt và ảnh chụp màn hình của bạn sẽ được giữ lại. Để giữ lại các tùy chọn cài đặt của bản sao đã giải nén, hãy sao chép tệp settings.ini vào %LOCALAPPDATA%\\FastKeyboardScreenshot."
+  ]
+}
