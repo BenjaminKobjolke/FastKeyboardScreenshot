@@ -10,6 +10,7 @@
 #Include %A_ScriptDir%\lib\image.ahk
 #Include %A_ScriptDir%\github_modules\RapidOCR-AutoHotkey\RapidOCR\RapidOCR.ahk
 #Include %A_ScriptDir%\lib\capture.ahk
+#Include %A_ScriptDir%\lib\video.ahk
 #Include %A_ScriptDir%\lib\crop.ahk
 #Include %A_ScriptDir%\lib\arrow.ahk
 #Include %A_ScriptDir%\lib\number.ahk
@@ -57,6 +58,11 @@ editWithShareX := 0
 ocrScreenshot := 0
 captureCursor := 0
 showWindow := 0
+
+; Global variables for video recording
+recordVideo := 0
+recordingPid := 0  ; 0 = not recording
+recordingFile := ""
 
 ; Register message handler for resolution changes
 OnMessage(0x007E, "HandleResolutionChange")
@@ -259,6 +265,8 @@ return
 ; Cleanup GDI+ and RapidOCR on script exit
 CleanupAll() {
     global pGdipToken, rapidOcr
+    ; Finalize a running recording so the file stays playable
+    StopFfmpeg()
     ; Terminate RapidOCR process
     if (IsObject(rapidOcr)) {
         try rapidOcr.exec.Terminate()

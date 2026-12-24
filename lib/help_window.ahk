@@ -40,7 +40,7 @@ ShowHelpWindow:
 	Gui, HelpWindow:Add, Text, x200 y+5 c808080, r
 	Gui, HelpWindow:Add, Text, x+10 yp cE0E0E0, Same region again
 	Gui, HelpWindow:Add, Text, x200 y+5 c808080, Alt+Shift+Q
-	Gui, HelpWindow:Add, Text, x+10 yp cE0E0E0, Cancel
+	Gui, HelpWindow:Add, Text, x+10 yp cE0E0E0, Cancel / stop
 
 	; Column 3: MODIFIERS
 	Gui, HelpWindow:Font, s11 cFFFFFF Bold, Segoe UI
@@ -62,6 +62,8 @@ ShowHelpWindow:
 	Gui, HelpWindow:Add, Text, x+10 yp cE0E0E0, Edit ShareX
 	Gui, HelpWindow:Add, Text, x380 y+5 c808080, o
 	Gui, HelpWindow:Add, Text, x+10 yp cE0E0E0, OCR screenshot
+	Gui, HelpWindow:Add, Text, x380 y+5 c808080, v
+	Gui, HelpWindow:Add, Text, x+10 yp cE0E0E0, Record MP4
 
 	; Footer
 	Gui, HelpWindow:Font, s9 c606060 Normal, Segoe UI

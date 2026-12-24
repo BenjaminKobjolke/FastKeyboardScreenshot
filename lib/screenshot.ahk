@@ -97,6 +97,13 @@ CreateScreenshot:
 		screenShotEndY := helper
     }
 
+	if(recordVideo = 1) {
+		StartRecording(screenShotStartX, screenShotStartY, screenShotEndX, screenShotEndY)
+		Sleep, 1000
+		ToolTip,
+		return
+	}
+
 	CaptureScreen(screenShotStartX ", " screenShotStartY ", " screenShotEndX ", " screenShotEndY, captureCursor, saveToFile, uploadAfterCapture, editWithShareX, ocrScreenshot, 0, resizeNextScreenshotBy, screenshotFolder, sharexPath, showWindow)
 	Sleep, 1000
 	ToolTip,

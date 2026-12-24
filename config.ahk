@@ -19,6 +19,9 @@ SetBatchLines -1
 ; Read settings from settings.ini
 IniRead, screenshotFolder, %settingsFile%, General, ScreenshotFolder, %A_ScriptDir%\screenshots
 
+; ffmpeg executable for video recording (default: found through PATH)
+IniRead, ffmpegPath, %settingsFile%, General, FfmpegPath, ffmpeg
+
 ; Read FTP settings
 IniRead, useInBuildFTP, %settingsFile%, FTP, UseInBuildFTP, 0
 IniRead, ftpHost, %settingsFile%, FTP, host,

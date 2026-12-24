@@ -6,9 +6,11 @@ IsInteractiveMode() {
     return interactiveMode = 1
 }
 
-; Main hotkey to start/cancel screenshot mode
+; Main hotkey to start/cancel screenshot mode, or stop a running recording
 !+q::
-	if(interactiveMode = 1) {
+	if(recordingPid) {
+		StopRecording()
+	} else if(interactiveMode = 1) {
 		ToolTip, Keyboard screenshot cancelled
 		GoSub, ScreenshotDone
 	} else {
@@ -26,6 +28,7 @@ IsInteractiveMode() {
 		ocrScreenshot := 0
 		captureCursor := 0
 		showWindow := 0
+		recordVideo := 0
 		SetTimer, MouseHintTimer, 100
 		ToolTip, move to START position with arrow keys`nthen press space
 	}
@@ -159,6 +162,17 @@ m::
 	}
 return
 
+; Record video instead of taking a screenshot
+v::
+	if(recordVideo = 1) {
+		recordVideo := 0
+		ToolTip, Screenshot will be taken
+	} else {
+		recordVideo := 1
+		ToolTip, Region will be recorded as MP4`nstop recording with Alt+Shift+Q
+	}
+return
+
 ; Upload with ShareX
 u::
 	ToolTip, Screenshot will be uploaded
@@ -197,6 +211,12 @@ a::
 	interactiveMode := 0
 	SetTimer, MouseHintTimer, Off
 	DestroyGuis()
+	if(recordVideo = 1) {
+		WinGetPos, winX, winY, winW, winH, A
+		StartRecording(winX, winY, winX + winW, winY + winH)
+		GoSub, ScreenshotDone
+		return
+	}
 	CaptureScreen(1, captureCursor, saveToFile, uploadAfterCapture, editWithShareX, ocrScreenshot, 0, resizeNextScreenshotBy, screenshotFolder, sharexPath, showWindow)
 	GoSub, ScreenshotDone
 return
