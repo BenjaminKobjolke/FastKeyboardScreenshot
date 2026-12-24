@@ -12,9 +12,12 @@ Configured by `tools/release_create.ini` and run by `release-tool create`. It:
 2. bumps the version (`tools\version_increment.bat`),
 3. translates the notes (`tools\translator_release_notes.bat`),
 4. builds (`build_release.bat`); a failed build rolls the version back,
-5. asks **Publish to Website?** and uploads the installer and the notes by FTP,
-6. asks **Commit, tag and push?** The tag is the plain version, e.g. `0.5.0`,
-7. asks **Create GitHub Release?** and attaches the installer.
+5. uploads the installer and the notes by FTP,
+6. commits, tags and pushes. The tag is the plain version, e.g. `0.5.0`,
+7. creates the GitHub Release and attaches the installer.
+
+Nothing is asked: the launcher passes `--yes`. This also applies to `--internal`, which then
+uploads the internal build to the website. Remove `--yes` from the launcher to be asked again.
 
 The commit uses `git add -A`: commit or stash unrelated changes first.
 
