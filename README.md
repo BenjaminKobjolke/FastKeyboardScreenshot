@@ -138,6 +138,26 @@ Draw straight lines on your screenshot.
 
 Line color and size are saved to settings.ini.
 
+#### Record video (MP4)
+
+Press v during the screenshot process to record the region as an MP4 video instead of taking a screenshot.
+
+- Press Alt Shift Q to start, then press v
+- Select the region as usual, or press r (same region) or a (active window)
+- A border around the region shows that the recording is running
+- Press Alt Shift Q to stop
+
+The video is saved in the ScreenshotFolder and the file is copied to the clipboard, so you can paste it into Explorer or a chat.
+Press 'o' in the tooltip to open it.
+Delay (d), scale (1,2,3), mouse cursor (m) and upload (u) also work for videos. With upload enabled, the URL is copied instead.
+Window preview, ShareX editing and OCR are ignored. Videos have no sound.
+
+This needs [ffmpeg](https://ffmpeg.org/) in your PATH, or its location in settings.ini:
+```ini
+[General]
+FfmpegPath=C:\Tools\ffmpeg\bin\ffmpeg.exe
+```
+
 #### Capture active window
 
 Press a during the screenshot process to capture the active window immediately.
